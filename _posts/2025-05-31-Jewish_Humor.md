@@ -1147,3 +1147,12 @@ The genii is silent for a minute, then replies,
 
 ~~~~~
 ~~~~~
+Moases Montefiore, the weaalthy Jewish philanthropist,
+was once at a dinner where a guest was holding forth
+on his recent trip to Japan. When asked what he found
+noteworthy, the traveler replied," I was most pleased
+with the fact that Japan had neither pigs nor Jews."
+Montefiore replied, "Perhaps we can travel together
+next time and rectify the situation."
+~~~~~
+~~~~~
