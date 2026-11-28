@@ -1156,3 +1156,14 @@ Montefiore replied, "Perhaps we can travel together
 next time and rectify the situation."
 ~~~~~
 ~~~~~
+Chaim comes to Yekhiel with a deal.
+"My friend, have I got a bargain for you!
+For only $5,000, a genuine African elephant!"
+"Are you crazy? What would I do with an African elephant?
+I live in a one-bedroom apartment!"
+"This is a beautiful,strong,intelligent elephant," persists Chaim.
+"My apartment is on the fourth floor of a walk-up building.
+You're talking craziness. What would I do with such a thing?"
+"Listen,", says Chaim, "I also have a baby elephant,
+cute as a button. You can have both for only $7,000 dollars."
+"Now," says Yekhiel, "You're beginning to interest me."
