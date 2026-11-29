@@ -1147,7 +1147,7 @@ The genii is silent for a minute, then replies,
 
 ~~~~~
 ~~~~~
-Moses Montefiore, the weaalthy Jewish philanthropist,
+Moses Montefiore, the wealthy Jewish philanthropist,
 was once at a dinner where a guest was holding forth
 on his recent trip to Japan. When asked what he found
 noteworthy, the traveler replied," I was most pleased
