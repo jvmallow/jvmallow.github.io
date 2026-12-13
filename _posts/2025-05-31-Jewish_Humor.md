@@ -1175,3 +1175,5 @@ The waiter comes over.  "What'll ya have?"
 The waiter returns, serves the eggs, and walks away.
 The guy asks, "What about the few kind words?"
 "Don't eat the eggs."
+~~~~~
+~~~~~
