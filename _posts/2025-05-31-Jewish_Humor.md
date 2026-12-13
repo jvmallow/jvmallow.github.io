@@ -1170,7 +1170,7 @@ cute as a button. You can have both for only $7,000 dollars."
 ~~~~~
 ~~~~~
 A sad looking guy goes into his favorite Jewish restaurant.
-The  waiter comes over.  "What'll ya have?"
+The waiter comes over.  "What'll ya have?"
 "A couple of fried eggs and a few kind words."
 The waiter returns, serves the eggs, and walks away.
 The guy asks, "What about the few kind words?"
