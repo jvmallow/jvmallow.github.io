@@ -1177,3 +1177,17 @@ The guy asks, "What about the few kind words?"
 "Don't eat the eggs."
 ~~~~~
 ~~~~~
+Three Jewish guys taking a walk come to a church with a sign:
+If you convert, we will give you $1,000.
+They discuss whether this can be true. 
+One volunteers to go in and test it.
+A half hour later he coms out.
+His friends ask, "Did you convert?"
+"Yes."
+Did you get the $1,000?"
+"Is that all you people think about?"
+
+
+
+
+
