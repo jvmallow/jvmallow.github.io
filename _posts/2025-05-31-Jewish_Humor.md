@@ -1184,7 +1184,7 @@ One volunteers to go in and test it.
 A half hour later he comes out.
 His friends ask, "Did you convert?"
 "Yes."
-Did you get the $1,000?"
+"Did you get the $1,000?"
 "Is that all you people think about?"
 ~~~~~
 ~~~~~
